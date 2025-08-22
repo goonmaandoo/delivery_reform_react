@@ -416,17 +416,20 @@ export default function RoomTest({ initialRoom, roomId }) {
   return (
     <main  className={styles.roomContainer}>
     <div className={styles.roomContainer_box}>
+      <div className={styles["room_imfo"]}>
+        <button
+              className={styles.leaveButton}
+              // onClick={() =>
+              //   handleLeaveRoom({ room, user, roomId, status, navigate })
+              // }
+          ></button>
+      </div>
       <div className={styles.roomContentWrapper}>
         {/* 왼쪽 영역 */}
         <div className={styles.leftColumn}>
           <div className={styles.titleWrapper}>
             {/* ← 버튼 */}
-            <button
-              className={styles.leaveButton}
-              onClick={() =>
-                handleLeaveRoom({ room, user, roomId, status, navigate })
-              }
-            >
+            
               <img
                 className={styles.backIcon}
                 src="https://s3.us-east-1.amazonaws.com/delivery-bucket2025.08/imgfile/main_img/backbtn.png"
