@@ -1,0 +1,9 @@
+.roomContainer{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+.roomContainer_box{
+    width: 1280px;
+    margin: 60px 20px;
+}

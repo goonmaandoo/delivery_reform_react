@@ -1,0 +1,156 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+    margin: 80px;
+    min-height: 600px;
+}
+
+.login-box {
+    display: flex;
+    border: 1px solid #999;
+    padding: 40px;
+    border-radius: 10px;
+    height: 400px;
+
+}
+
+.login-left {
+    margin-right: 40px;
+    text-align: center;
+}
+
+.login-logo {
+    width: 400px;
+    margin-top: 40px;
+    height: auto;
+}
+
+.login-right {
+    display: flex;
+    flex-direction: column;
+    margin-top: 60px;
+}
+
+.login-right input {
+    margin-bottom: 10px;
+    padding: 12px;
+    font-size: 1.2rem;
+    border: 1px solid #999;
+    border-radius: 5px;
+    width: 350px;
+}
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1rem;
+    margin: 5px 0 15px;
+}
+
+.login-button {
+    background-color: #ffb1b1;
+    color: black;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+.login-button:hover {
+    background-color: #ffc3c3;
+}
+
+
+@media (max-width: 1024px) {
+    .login-box {
+        padding: 30px;
+    }
+
+    .login-logo {
+        width: 300px;
+    }
+
+    .login-right input {
+        width: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .login-container {
+        margin: 40px;
+    }
+
+    .login-box {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+    }
+
+    .login-left {
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+
+    .login-logo {
+        width: 250px;
+        margin-top: 0;
+    }
+
+    .login-right {
+        margin-top: 0;
+        align-items: center;
+        width: 100%;
+    }
+
+    .login-right input {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .login-button {
+        width: 90%;
+        max-width: 300px;
+    }
+
+    .login-options {
+        width: 90%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-container {
+        margin: 20px;
+    }
+
+    .login-box {
+        padding: 20px;
+    }
+
+    .login-logo {
+        width: 200px;
+    }
+
+    .login-right input,
+    .login-button,
+    .login-options {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .login-right input {
+        font-size: 16px;
+    }
+
+    .login-button {
+        font-size: 18px;
+        padding: 8px;
+    }
+
+    .login-options {
+        font-size: 12px;
+    }
+}

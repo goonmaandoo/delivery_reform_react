@@ -1,0 +1,861 @@
+/* MyPage.module.css */
+
+/* 기본 스타일 (1280px 이상) */
+.myPage_main {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+.myPage_box {
+  width: 1280px;
+  padding: 80px 20px;
+  box-sizing: border-box;
+}
+.myPage_userInfo {
+  width: 100%;
+  height: 235px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 55px;
+  box-sizing: border-box;
+  box-shadow: 4px 6px 2px rgba(0, 0, 0, 0.2);
+}
+.fileUpload {
+  display: none;
+}
+.circle_with_text {
+  justify-content: center;
+  margin-right: 40px;
+  width: 110px;
+}
+.circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 1px solid #ccd;
+  object-fit: cover;
+  display: block;
+}
+.circle img {
+  object-fit: cover;
+}
+.circle_text {
+  margin-top: 8px;
+  text-align: center;
+  font-size: 17px;
+  display: flex;
+  cursor: pointer;
+}
+.circle_pencil {
+  width: 21px;
+  height: 21px;
+  color: black;
+  margin: 2px;
+}
+.userRating_body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.userRating {
+  width: 640px;
+  height: 60px;
+}
+.usernickName {
+  font-size: 22px;
+  font-weight: 700;
+}
+.bearImage {
+  width: 30px;
+  height: 30px;
+  margin-right: 10px;
+}
+.progress_box {
+  width: 545px;
+  height: 20px;
+  margin: 20px 0;
+  background-color: #eee;
+  border-radius: 10px;
+  appearance: none;
+  -webkit-appearance: none;
+  box-sizing: border-box;
+}
+.progress_box::-webkit-progress-bar {
+  background-color: #eee;
+  width: 100%;
+}
+.progress_box::-webkit-progress-value {
+  background-color: #ff6b6b;
+}
+.progress_box::-moz-progress-bar {
+  background-color: #ff6b6b;
+}
+.user_cash {
+  width: 340px;
+  height: 120px;
+  box-sizing: border-box;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+}
+.coin_imo {
+  width: 40px;
+  height: 40px;
+}
+.coin_confirm {
+  font-size: 20px;
+  margin-left: auto;
+}
+.charge_Button {
+  padding: 4px 9px;
+  font-size: 20px;
+  background-color: white;
+  color: #ff6b6b;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background-color 0.3s ease;
+}
+.charge_Button:hover {
+  background-color: #ff6b6b;
+  color: white;
+}
+.main_body {
+  margin: 20px 0;
+  width: 100%;
+  height: auto;
+  min-height: 580px;
+  padding: 40px 30px;
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 4px 6px 2px rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  display: flex;
+}
+.my_MenuUl {
+  list-style: none;
+  padding-inline-start: 0;
+  width: 170px;
+}
+.my_MenuLi {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+.my_Menu_right {
+  background-color: #f7f7f7;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  margin-left: 25px;
+  width: 985px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+.myHeader {
+  font-weight: bold;
+  font-size: 24px;
+  border-bottom: solid 1px #ccd;
+  padding: 14px;
+}
+.userInfo {
+  padding: 45px 142.5px;
+  font-size: 18px;
+  background-color: white;
+  border-radius: 10px;
+  box-sizing: border-box;
+  margin-top: 20px;
+  box-shadow: rgba(0, 0, 0, 0.04) 0px 2px;
+  border: 1px solid rgb(221, 221, 221);
+}
+.userDetail {
+  display: flex;
+  align-items: center;
+  width: 540px;
+}
+.myButtonContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.infoRow {
+  display: flex;
+  margin-bottom: 45px;
+  justify-content: center;
+  align-items: center;
+}
+.infoRow .label {
+  width: 100px;
+  font-weight: 500;
+}
+.infoRow .value {
+  width: 535px;
+  margin-left: 25px;
+  border-bottom: solid #ccc 2px;
+}
+.editnameButton {
+  border-radius: 10px;
+  border: none;
+  width: 90px;
+  height: 30px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  background-color: #ffb1b1;
+}
+.editnameButton:hover {
+  background-color: #ff8a8a;
+}
+.editInput {
+  border: none;
+  border-bottom: solid 1px #ccd;
+  font-size: 18px;
+  outline: none;
+  margin-left: 25px;
+  width: 540px;
+  padding-bottom: 5px;
+}
+.info_Row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.myButtonEdit {
+  text-align: center;
+  width: 160px;
+  height: 45px;
+  font-weight: 500;
+  font-size: 18px;
+  padding: 5px;
+  margin: 10px;
+  border-radius: 7px;
+  background-color: #ffb1b1;
+  cursor: pointer;
+  border: none;
+}
+.myButtonEdit:hover {
+  background-color: #ff8a8a;
+}
+.editemailButton {
+  border-radius: 10px;
+  width: 370px;
+  height: 50px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  margin: 10px;
+  transition: background-color 0.3s ease;
+  background-color: #ffb1b1;
+  border: none;
+}
+.editemailButton:hover {
+  background-color: #ff8a8a;
+}
+.order_body {
+  box-sizing: border-box;
+}
+.qnaButtonWrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+  margin-top: 20px;
+}
+.myQna {
+  border: solid 2px gray;
+  margin: 20px 0;
+  padding-bottom: 10px;
+  border-radius: 15px;
+  background-color: white;
+  border: 1px solid rgb(221, 221, 221);
+  box-shadow: rgba(0, 0, 0, 0.04) 0px 2px;
+}
+.qnaDate {
+  padding: 10px;
+  border-bottom: 1px dotted;
+  color: gray;
+  font-size: 16px;
+  font-weight: 700;
+  box-sizing: border-box;
+}
+.qnaTitle {
+  box-sizing: border-box;
+  padding: 20px;
+  position: relative;
+}
+.qnaanswer {
+  padding-bottom: 15px;
+  font-size: 16px;
+}
+.qnaContent {
+  padding: 20px 0;
+}
+.qnaTextArea {
+  width: 100%;
+  height: 180px;
+  font-size: 14px;
+  font-weight: 1000;
+  border: none;
+  resize: none;
+}
+.deleteReview {
+  border-radius: 5px;
+  margin: 10px 0;
+  cursor: pointer;
+  width: 80px;
+  height: 35px;
+  font-weight: 400;
+  font-size: 14px;
+  background-color: #d4d4d4;
+  border: none;
+}
+.editReview {
+  border-radius: 5px;
+  margin: 10px;
+  cursor: pointer;
+  width: 80px;
+  height: 35px;
+  font-weight: 400;
+  font-size: 14px;
+  background-color: #ffb1b1;
+  border: none;
+}
+.editReview:hover {
+  background-color: #ff8a8a;
+}
+.deleteReview:hover {
+  background-color: #ceced3;
+}
+.gaugeBar {
+  width: 545px;
+  height: 20px;
+  margin: none;
+  background-color: #eee;
+  left: -20px;
+  top: 20px;
+}
+.gaugeFill {
+  background-color: "#ff6b6b";
+}
+.gaugeBar {
+  margin: -11px 20px 5px;
+  position: relative;
+  background-color: #eee;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+.gaugeFill {
+  height: 100%;
+  transition: width 0.6s ease-in-out;
+}
+.gaugeText {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-weight: bold;
+  color: #000;
+  font-family: Arial, sans-serif;
+  pointer-events: none;
+  user-select: none;
+}
+.myButtonQuit {
+  text-align: center;
+  width: 160px;
+  height: 45px;
+  font-weight: 500;
+  font-size: large;
+  padding: 5px;
+  margin: 10px;
+  border-radius: 7px;
+  background-color: #d4d4d4;
+  cursor: pointer;
+  border: none;
+}
+.myButtonQuit:hover {
+  background-color: #ceced3;
+}
+input[readOnly] {
+  background-color: #d4d4d4;
+}
+.passwordEye {
+  border-bottom: solid;
+  width: 540px;
+  margin-left: 25px;
+  padding-bottom: 5px;
+}
+.passwordEye input {
+  border: none;
+  font-size: x-large;
+  margin-right: 200px;
+}
+.answer {
+  border-top: 1px solid #d0d0d0;
+  margin-top: 10px;
+  padding: 10px;
+}
+.answer b {
+  padding-top: 10px;
+}
+.answer h4 {
+  padding-left: 10px;
+  font-weight: 400;
+}
+.qnaPages {
+  text-align: center;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+.qnaPages button {
+  font-size: medium;
+  border: none;
+  cursor: pointer;
+  opacity: 0.5;
+  font-weight: normal;
+  margin: 0 5px;
+  padding: 5px 10px;
+  background: none;
+  color: rgb(66, 64, 64);
+  transition: opacity 0.3s, font-weight 0.3s, color 0.3s;
+}
+.qnaPages button:hover:not(:disabled) {
+  opacity: 0.8;
+  color: #333;
+}
+.qnaPages button.activePage {
+  font-weight: bold;
+  opacity: 1;
+  color: black;
+  cursor: default;
+}
+.downIcon {
+  font-size: 30px;
+  color: #ff6b6b;
+  position: absolute;
+  bottom: 0px;
+  right: 15px;
+}
+.sendemailbtn {
+  width: 550px;
+  height: 37px;
+  margin-left: 20px;
+  font-size: 16px;
+  border: none;
+}
+.menuSticky {
+  position: sticky;
+  top: 25px;
+  z-index: 10;
+}
+.qnaWriteBtn {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.qnaWriteBtn:hover {
+  background-color: #e35a5a;
+}
+.myPage {
+  display: flex;
+  background-color: white;
+  box-sizing: border-box;
+  border-radius: 10px;
+  box-shadow: 4px 6px 2px rgba(0, 0, 0, 0.2);
+  gap: 20px;
+}
+.myPageLeft {
+  flex: 0 0 340px;
+  border-right: 1px solid #ccc;
+  padding: 20px;
+  box-sizing: border-box;
+  min-width: 200px;
+}
+.profile {
+  border: 1px solid #ccc;
+  margin: 2px;
+  width: 300px;
+  height: 120px;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 4px 6px 2px rgba(0, 0, 0, 0.2);
+}
+.userName {
+  font-size: large;
+  font-weight: bold;
+  margin: 18px 125px 1px 22px;
+}
+
+.myCash {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  max-width: 300px;
+  margin-right: 180px;
+  font-size: large;
+  box-sizing: border-box;
+  padding: 0 25px;
+}
+.label {
+  flex-shrink: 0;
+}
+.amount {
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100px;
+  margin-left: 10px;
+}
+/* MyPage.module.css */
+.myMenu {
+  padding: 0px 7px 0px 95px;
+}
+.myMenuUl {
+  list-style-type: none;
+  padding-left: 20px;
+}
+.myMenuLi {
+  font-size: 21px;
+  margin: 10px 10px 30px 40px;
+}
+.myMenuLi::before {
+  content: "- ";
+  color: black;
+  font-weight: bold;
+  margin-right: 8px;
+  display: inline-block;
+  width: 12px;
+}
+.myPageRight {
+  flex: 1 1 700px;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-y: auto;
+  border-right: solid 1px #ccc;
+  min-width: 300px;
+}
+.chargeButton {
+  padding: 4px 9px;
+  font-size: 15px;
+  background-color: none;
+  color: #ff6b6b;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+.chargeButton:hover {
+  background-color: #1fab89;
+  color: white;
+}
+.skeletonCard {
+  padding: 18px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  background: #f9f9fa;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+.skeletonBox {
+  background: linear-gradient(90deg, #eeeeee 25%, #dddddd 50%, #eeeeee 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: 6px;
+  height: 16px;
+  margin-bottom: 10px;
+}
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.short {
+  width: 40%;
+}
+.medium {
+  width: 60%;
+}
+.long {
+  width: 80%;
+}
+.qnaSkeletonCard {
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  background-color: #fdfdfd;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.05);
+  min-height: 360px;
+}
+.qnaSkeletonBox {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: 6px;
+  height: 16px;
+  margin-bottom: 10px;
+}
+.qnaShort {
+  width: 30%;
+}
+.qnaMedium {
+  width: 60%;
+}
+.qnaLong {
+  width: 90%;
+}
+
+/* 1280px 미만 (데스크탑) */
+@media (max-width: 1280px) {
+  .myPage_box {
+    width: 100%;
+    padding: 60px 15px;
+  }
+  .myPage_userInfo {
+    flex-direction: column;
+    height: auto;
+    padding: 30px 15px;
+    text-align: center;
+  }
+  .circle_with_text {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+  .userRating_body {
+    flex-direction: column;
+    margin-bottom: 20px;
+  }
+  .userRating {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+  .userDetail {
+    justify-content: center;
+    width: 100%;
+  }
+  .user_cash {
+    width: 100%;
+    justify-content: center;
+    padding: 20px;
+  }
+  .coin_confirm {
+    margin-left: 10px;
+  }
+  .main_body {
+    flex-direction: column;
+    padding: 20px;
+  }
+  .my_MenuUl {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding-left: 0;
+    border-bottom: 1px solid #ccc;
+    margin-bottom: 20px;
+  }
+  .my_MenuLi {
+    margin-bottom: 10px;
+  }
+  .my_Menu_right {
+    margin-left: 0;
+    width: 100%;
+  }
+}
+
+/* 768px 미만 (태블릿) */
+@media (max-width: 768px) {
+  .myPage_userInfo {
+    padding: 20px 10px;
+  }
+  .circle {
+    width: 80px;
+    height: 80px;
+  }
+  .usernickName {
+    font-size: 20px;
+  }
+  .bearImage {
+    width: 25px;
+    height: 25px;
+  }
+  .progress_box {
+    width: 100%;
+  }
+  .user_cash {
+    height: 100px;
+    padding: 15px;
+  }
+  .coin_imo {
+    width: 30px;
+    height: 30px;
+  }
+  .coin_confirm {
+    font-size: 18px;
+  }
+  .charge_Button {
+    font-size: 18px;
+    padding: 4px 8px;
+  }
+  .my_MenuUl {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .my_MenuLi {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .my_MenuLi a {
+    padding: 5px 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+  }
+  .my_MenuLi a[style*="font-weight: bold"] {
+    background-color: #ffb1b1;
+    color: white !important;
+    border-color: #ffb1b1;
+  }
+  .myHeader {
+    font-size: 22px;
+  }
+  .userInfo {
+    padding: 25px 50px;
+  }
+  .infoRow {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 30px;
+  }
+  .infoRow .label {
+    width: 100%;
+    margin-bottom: 5px;
+  }
+  .infoRow .value,
+  .editInput,
+  .passwordEye {
+    width: 100%;
+    margin-left: 0;
+  }
+  .editnameButton {
+    width: 100%;
+    margin-top: 0px;
+  }
+  .myButtonEdit,
+  .myButtonQuit,
+  .editemailButton {
+    width: 100%;
+    margin: 5px 0;
+  }
+  .sendemailbtn {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 10px;
+  }
+}
+
+/* 480px 미만 (모바일) */
+@media (max-width: 480px) {
+  .my_MenuUl {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2열 그리드 */
+    gap: 12px;
+  }
+
+  .my_MenuLi {
+    margin-bottom: 0; /* grid에서 gap으로 간격 관리 */
+    text-align: center;
+  }
+
+  .myPage_box {
+    padding: 40px 10px;
+  }
+  .myPage_userInfo {
+    padding: 20px 5px;
+  }
+  .circle {
+    width: 60px;
+    height: 60px;
+  }
+  .circle_text {
+    font-size: 14px;
+  }
+  .circle_pencil {
+    width: 18px;
+    height: 18px;
+  }
+  .usernickName {
+    font-size: 18px;
+  }
+  .bearImage {
+    width: 20px;
+    height: 20px;
+  }
+  .coin_confirm {
+    font-size: 16px;
+  }
+  .charge_Button {
+    font-size: 16px;
+  }
+  .my_MenuUl {
+    flex-direction: column;
+    align-items: center;
+    border-bottom: none;
+  }
+  .my_MenuLi {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .my_Menu_right {
+    padding: 10px;
+  }
+  .myHeader {
+    font-size: 20px;
+  }
+  .userInfo {
+    padding: 15px;
+  }
+  .infoRow .label {
+    font-size: 16px;
+  }
+  .infoRow .value,
+  .editInput,
+  .passwordEye {
+    font-size: 16px;
+  }
+  .myButtonEdit,
+  .myButtonQuit,
+  .editemailButton {
+    font-size: 16px;
+    height: 40px;
+  }
+  .qnaWriteBtn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+  .gaugeBar {
+    width: 300px;
+    height: 20px;
+    margin: none;
+    background-color: #eee;
+    left: 1px;
+    top: 20px;
+  }
+}

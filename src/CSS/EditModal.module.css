@@ -1,0 +1,177 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.5);
+  /* 반투명 배경 */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal {
+  background: white;
+  padding: 24px;
+  border-radius: 10px;
+  width: 900px;
+  height: 400px;
+  max-width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.closeBtn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 18px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.editTitle {
+  margin: 0px 0px 7px 2px;
+}
+
+.titleInput {
+  border: none;
+  font-weight: bold;
+  font-size: medium;
+}
+
+.contentsInput {
+  width: 838px;
+  height: 200px;
+  border-radius: 5px;
+  border: solid 1px #9e9a9a;
+  margin: 2px 0px 10px 3px;
+}
+
+.saveButton {
+  border-radius: 5px;
+  margin: 10px;
+  cursor: pointer;
+  width: 60px;
+  height: 30px;
+  font-weight: 400;
+  font-size: 14px;
+  background-color: #ffb1b1;
+  border: none;
+}
+
+.cansleButton {
+  border-radius: 5px;
+  margin: 10px 0;
+  cursor: pointer;
+  width: 60px;
+  height: 30px;
+  font-weight: 400;
+  font-size: 14px;
+  background-color: #d4d4d4;
+  border: none;
+}
+
+.cansleButton:hover {
+  background-color: #ceced3;
+}
+
+.saveButton:hover {
+  background-color: #ff8a8a;
+}
+
+.qnaDate {
+  padding: 0px;
+  border-bottom: 1px dotted;
+  color: gray;
+  font-size: 15px;
+  font-weight: 700;
+  box-sizing: border-box;
+  margin: 5px 0px 5px 0px;
+}
+
+.qnaUpdate {
+  font-weight: 700;
+  font-size: 20px;
+}
+/* 태블릿: 1024px 이하 */
+@media (max-width: 1024px) {
+  .modal {
+    width: 95vw;
+    max-width: 90vw;
+    min-width: 0;
+    padding: 16px;
+  }
+  .titleInput,
+  .contentsInput {
+    width: 85vw;
+    min-width: 0;
+    font-size: 1rem;
+  }
+}
+
+/* 모바일: 600px 이하 */
+@media (max-width: 600px) {
+  .modal {
+    width: 95vw;
+    max-width: 90vw;
+    min-width: 0;
+    height: auto;
+    max-height: 90vh;
+    padding: 12px;
+    border-radius: 6px;
+  }
+  .titleInput,
+  .contentsInput {
+    width: 85vw;
+    min-width: 0;
+    font-size: 0.95rem;
+    border-radius: 4px;
+  }
+  .contentsInput {
+    height: 120px;
+  }
+  .saveButton,
+  .cansleButton {
+    width: 60px;
+    height: 28px;
+    font-size: 0.9rem;
+    margin-left: 2px;
+    margin-right: 4px;
+    border-radius: 4px;
+  }
+  .closeBtn {
+    top: 7px;
+    right: 9px;
+    font-size: 15px;
+    border-radius: 3px;
+    padding: 2px 6px;
+  }
+}
+
+/* ultra-narrow: 400px 이하 */
+@media (max-width: 400px) {
+  .modal {
+    padding: 6px;
+    border-radius: 3px;
+  }
+  .titleInput,
+  .contentsInput {
+    font-size: 0.85rem;
+    border-radius: 2px;
+    padding: 3px;
+  }
+  .contentsInput {
+    height: 80px;
+  }
+  .saveButton,
+  .cansleButton {
+    width: 36px;
+    height: 22px;
+    font-size: 0.8rem;
+  }
+}

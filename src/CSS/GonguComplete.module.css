@@ -1,0 +1,224 @@
+.container {
+  max-width: 390px;
+  margin: 30px auto 50px auto;
+  background: #fff;
+  border-radius: 20px;
+  padding: 15px 20px 30px 20px;
+  box-sizing: border-box;
+  box-shadow: 0 0 4px 1px rgba(0, 0, 0, 0.2);
+  font-family: 'Noto Sans KR', sans-serif;
+  color: #333;
+}
+
+.checkIcon {
+  font-size: 60px;
+  color: #ff6464;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.mainTitle {
+  text-align: center;
+  font-weight: 700;
+  font-size: 22px;
+  margin: 0 0 8px 0;
+  color: #222;
+}
+
+.subText {
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+  margin: 0 0 25px 0;
+}
+
+.roomInfo {
+  font-size: 13px;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.roomInfo h3 {
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #222;
+  
+}
+
+.roomInfo p {
+  margin: 2px 0;
+}
+
+.participantOrder {
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.participantOrder > h3 {
+  font-weight: 700;
+  margin-bottom: 15px;
+  border-left: 6px solid #ffb67b;
+  padding-left: 10px;
+  color: #444;
+
+}
+
+.orderBlock {
+  background-color: #ffe9c3;
+  border-radius: 6px;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  font-size: 13px;
+}
+
+.orderInfoRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #444;
+}
+
+.itemsHeader {
+  font-weight: 700;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+  margin-top: 10px;
+  margin-bottom: 8px;
+}
+
+.itemRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 13px;
+  color: #333;
+  gap: 10px;
+}
+
+.itemRow span:nth-child(1) {
+  flex: 1;
+  text-align: left;
+}
+
+.itemRow span:nth-child(2) {
+  flex: 1;
+  text-align: center;
+}
+
+.itemRow span:nth-child(3) {
+  flex: 1;
+  text-align: right;
+}
+
+.footerNotice {
+  background: #fff5db;
+  border-radius: 6px;
+  font-size: 12px ;
+  color: #a07f39;
+  text-align: center;
+  padding: 12px 10px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.btnPrimary,
+.btnSecondary {
+  flex: 1;
+  padding: 12px 0;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.btnPrimary {
+  background-color: #FFB1B1;
+  color: #555;
+}
+
+.btnPrimary:hover {
+  background-color: #FF6B6B;
+}
+
+.btnSecondary {
+  background-color: #f0f0f0;
+  color: #555;
+}
+
+.btnSecondary:hover {
+  background-color: #e5e5e5;
+}
+
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 600px;
+    padding: 30px 40px;
+    margin: 50px auto;
+  }
+
+  .mainTitle {
+    font-size: 26px;
+  }
+
+  .subText {
+    font-size: 16px;
+  }
+
+  .roomInfo {
+    font-size: 15px;
+  }
+
+  .participantOrder {
+    font-size: 15px;
+  }
+
+  .orderBlock {
+    font-size: 14px;
+    padding: 15px 20px;
+  }
+
+  .orderInfoRow,
+  .itemRow {
+    font-size: 14px;
+  }
+
+  .footerNotice {
+    font-size: 13px;
+    padding: 14px 12px;
+  }
+
+  .btnPrimary,
+  .btnSecondary {
+    font-size: 18px;
+    padding: 14px 0;
+  }
+}
+
+
+@media (max-width: 450px) {
+  .mainTitle {
+    font-size: 20px;
+  }
+
+  .subText {
+    font-size: 13px;
+  }
+
+  .btnPrimary,
+  .btnSecondary {
+    font-size: 14px;
+    padding: 10px 0;
+  }
+}
